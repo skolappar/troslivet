@@ -31,7 +31,7 @@
     { niva: 1, ritning: "synagoga",
       fraga: "Vad kallas judarnas byggnad för bön och samling?",
       alt: ["Synagogan", "Klostret", "Stupan"], r: 0,
-      forklaring: "Synagogan är judarnas bönehus. Judendomen har funnits i Sverige sedan 1700-talet, och den första synagogan byggdes i Stockholm år 1870." },
+      forklaring: "Synagogan är judarnas bönehus. Judendomen har funnits i Sverige sedan 1700-talet. Stora synagogan i Stockholm invigdes år 1870." },
 
     /* Nivå 2 – då och nu */
     { niva: 2, ritning: "kurva",

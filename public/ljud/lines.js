@@ -11,7 +11,7 @@ window.__ROST = {
  "Vad kallas muslimernas byggnad för bön?": "ea8b7064d6",
  "Rätt! Moskén är muslimernas bönehus. Islam kom till Sverige med invandring under 1900-talet, och i dag finns moskéer i många svenska städer.": "63a76ac59d",
  "Vad kallas judarnas byggnad för bön och samling?": "d098fc0f31",
- "Rätt! Synagogan är judarnas bönehus. Judendomen har funnits i Sverige sedan 1700-talet, och den första synagogan byggdes i Stockholm år 1870.": "1bfa9c28ee",
+ "Rätt! Synagogan är judarnas bönehus. Judendomen har funnits i Sverige sedan 1700-talet. Stora synagogan i Stockholm invigdes år 1870.": "ce0c3bf26e",
  "Hur stor del av befolkningen var medlem i Svenska kyrkan år 1972?": "3b7effab73",
  "Rätt! År 1972 var 95,2 procent av befolkningen medlem i Svenska kyrkan. I dag är andelen ungefär hälften, så den har minskat kraftigt.": "3a068a938d",
  "Hur har andelen medlemmar i Svenska kyrkan förändrats sedan 1970-talet?": "b07f371e7e",

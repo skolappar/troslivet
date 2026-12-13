@@ -42,7 +42,7 @@
     s += '<path d="M196 250 v-44 a24 24 0 0 1 48 0 v44 Z" fill="#8b6a3f"/>';
     s += '<circle cx="240" cy="150" r="16" fill="#fdf8ec" stroke="' + G + '" stroke-width="3"/>';
     s += '<rect x="96" y="100" width="38" height="34" rx="6" fill="' + S1 + '"/>';
-    s += txt(200, 284, "Svenska kyrkan", 21, G, 700);
+    s += txt(200, 284, "drygt 5 miljoner medlemmar", 21, G, 700);
     return svg(s);
   }
 
@@ -79,7 +79,7 @@
     s += '<path d="M170 246 v-40 a30 30 0 0 1 60 0 v40 Z" fill="#8b6a3f"/>';
     s += '<circle cx="110" cy="176" r="14" fill="#fdf8ec" stroke="' + G + '" stroke-width="3"/>';
     s += '<circle cx="250" cy="176" r="14" fill="#fdf8ec" stroke="' + G + '" stroke-width="3"/>';
-    s += txt(200, 286, "moskén", 21, G, 700);
+    s += txt(200, 286, "bönehus med minaret", 21, G, 700);
     return svg(s);
   }
 
@@ -92,7 +92,7 @@
     s += '<path d="M176 246 v-40 a24 24 0 0 1 48 0 v40 Z" fill="#8b6a3f"/>';
     s += '<circle cx="124" cy="172" r="13" fill="#fdf8ec" stroke="' + G + '" stroke-width="3"/>';
     s += '<circle cx="276" cy="172" r="13" fill="#fdf8ec" stroke="' + G + '" stroke-width="3"/>';
-    s += txt(200, 286, "synagogan", 21, G, 700);
+    s += txt(200, 286, "bönehus med davidsstjärna", 21, G, 700);
     return svg(s);
   }
 
@@ -175,7 +175,7 @@
     s += '<circle cx="200" cy="98" r="13" fill="#fdf8ec" stroke="' + K + '" stroke-width="2.5"/>';
     s += '<ellipse cx="278" cy="96" rx="76" ry="52" fill="#fdf8ec" stroke="' + K + '" stroke-width="3"/>';
     s += '<path d="M278 118 C246 98 232 84 232 70 C232 56 244 48 258 48 C268 48 274 54 278 62 C282 54 288 48 298 48 C312 48 324 56 324 70 C324 84 310 98 278 118 Z" fill="' + S1 + '"/>';
-    s += txt(200, 276, "ett sätt att se på livet", 19, G, 700);
+    s += txt(200, 276, "vad är viktigt i livet?", 19, G, 700);
     return svg(s);
   }
 
